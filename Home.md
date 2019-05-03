@@ -32,4 +32,6 @@ If you have a problematic data file that won't upload somewhere, you may be able
 
 ## More to come
 
+I have a parser that reads Dante Labs .vcf files but don't have enough validation it's working properly. If you're interested in this topic, please contact me.
+
 I have other ideas, and I will likely add more tools. Stay tuned!
