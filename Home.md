@@ -4,6 +4,10 @@ It's a place for feedback, discussion, collaboration, ideas, suggestions, etc.
 
 ## Current project status:
 
+Gedmatch has imlemented "super kit" for Tier 1 users. In many cases, that may be your best option besides combine-kits.py. You can now upload your separate data files to gedmatch without using combine-kits.py, combine them into a "super kit" on the Gedmatch site, and then mark all of the individual kits as "research" so they don't show up in public searches.
+
+combine-kits user stories are still valid, however. You may wish to have access to the combined kit for other reasons, or you may want to see the raw data resulting from combining kits. There have also been many reports of "incompatible" data files that won't upload to gedmatch. These "incompatible" data files may be fixed by running combine-kits.py on the single data file that's failing. The output is likely to be "clean" and upload OK to gedmatch.
+
 I've used my own data files (myself and two parents at three testing companies) to produce a combined and extended kit for myself, which I uploaded to gedmatch. The resulting kit had far greater coverage and eliminated almost all
 of the matches that previously had poor overlap. I will fix defects and accept contributions to this project. Feel free to edit this wiki.
 
