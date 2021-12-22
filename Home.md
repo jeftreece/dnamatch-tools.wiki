@@ -2,7 +2,13 @@
 
 It's a place for feedback, discussion, collaboration, ideas, suggestions, etc.
 
-## Current project status:
+## Winter 2021
+
+A tool for getting match lists into a spreadsheet, sniff-ancestry.py, is new. A companion, merge-csv.py, is helpful in putting multiple match list spreadsheets into one merged list.
+
+Also opened up the discussion forum as a place to ask questions and correspond about experiences.
+
+## Older notes
 
 Gedmatch has imlemented "super kit" for Tier 1 users. In many cases, that may be your best option besides combine-kits.py. You can now upload your separate data files to gedmatch without using combine-kits.py, combine them into a "super kit" on the Gedmatch site, and then mark all of the individual kits as "research" so they don't show up in public searches.
 
@@ -17,7 +23,7 @@ Not much testing has been done with phasing. I am corresponding with Dr. Tim Jan
 
 I don't know of defects, but as this project is in very early stages, you may expect some issues when running it. All feedback is welcome.
 
-## Technical discussion
+## Technical discussion about merging DNA raw data
 
 The input file is a simple .csv. Most of the testing companies use a similar format. This means the programs here will likely support your data file "out of the box" and if not, it may be a few simple changes to get it to work.
 
@@ -29,6 +35,23 @@ If there's Y and/or MT apparently present in the input, they are labeled this wa
 Anything representing X is labeled as '23' regardless of what it was in the input.
 
 If you have a problematic data file that won't upload somewhere, you may be able to run it through combine-kits.py, listing only that file as input. A new file will be written that might upload OK.
+
+## Technial discussion about sniff-ancestry
+
+At present, the company does not provide any way to directly download match lists. So one needs to get creative. If the match list is displayed in a web page, it's possible to pull out the information.
+
+The script parses the .html, looking for certain tags and keywords. This approach means that anything you see on the screen could,
+in theory, be pulled out into a spreadsheet.
+Because it's parsing based on strings and tags that could change in the future, this script could break.
+If it breaks due to web page updates and layout changes, it should be easy to fix.
+There are some .html reformatters that introduce indentation and white space, making it easier to open the .html in an editor.
+The only approach I know is open the .html, find the section that has the information you want, and adjust the matching in the script
+to pick up the new format.
+
+The script uses a python module called Beautiful Soup. This module reads the .html and simplifies searching through it.
+The script also requires python3. Some installations of python may still be python2, which is old. If you can run
+python3 and you can import bs4, the script should run for you. Everything else in the script is pretty standard.
+
 
 ## More to come
 
