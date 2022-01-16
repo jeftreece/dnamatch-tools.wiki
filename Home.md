@@ -2,6 +2,14 @@
 
 It's a place for feedback, discussion, collaboration, ideas, suggestions, etc.
 
+## Winter 2022
+
+A request was made to port sniff-ancestry to MyHeritage. I'm not sure what this means, since it's already possible to download MH match lists (and segment lists, which is cool and useful). Need some more info.
+
+sniff-ancestry.py: a few minor issues have been fixed, and there is some validation it's working for people.
+
+sniff-ff.py: I have this script for pulling matches out of Family Finder match lists, into a format that's more directly usable by gephi et al. However, I'm not pushing out this version yet because there's a difficult issue with duplicate names. There can be multiple instances of people with the same name in the match lists.
+
 ## Winter 2021
 
 A tool for getting match lists into a spreadsheet, sniff-ancestry.py, is new. A companion, merge-csv.py, is helpful in putting multiple match list spreadsheets into one merged list.
