@@ -4,6 +4,8 @@ It's a place for feedback, discussion, collaboration, ideas, suggestions, etc.
 
 ## Winter 2022
 
+Some methods of graphing clusters of matches, e.g. from Ancestry, involve putting names manually into spreadsheets. Using the name of the person seems to be problematic because names are not unique identifiers. I also have this problem with Family Finder matches, because even though I can download the match list as a .csv file, there is no unique identifier available. If two people match someone named John Doe, there is no way to tell if it's the same person. I've run across many instances of duplicate names. With a large database of people and the possibility that users will use initials or aliases instead of an actual name, the problem gets worse. sniff-ancestry.py overcomes this issue because it also saves a unique identifier in the spreadsheet.
+
 A request was made to port sniff-ancestry to MyHeritage. I'm not sure what this means, since it's already possible to download MH match lists (and segment lists, which is cool and useful). Need some more info.
 
 sniff-ancestry.py: a few minor issues have been fixed, and there is some validation it's working for people.
