@@ -60,7 +60,8 @@ to pick up the new format.
 
 The script uses a python module called Beautiful Soup. This module reads the .html and simplifies searching through it.
 The script also requires python3. Some installations of python may still be python2, which is old. If you can run
-python3 and you can import bs4, the script should run for you. Everything else in the script is pretty standard.
+python3 and you can import bs4 with the lxml parser, the script should run for you. Everything else in the script is pretty standard.
+If anything is missing at runtime, just run `pip install <missing thing>` to get it.
 
 
 ## More to come
