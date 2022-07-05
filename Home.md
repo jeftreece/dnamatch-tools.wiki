@@ -46,7 +46,7 @@ Anything representing X is labeled as '23' regardless of what it was in the inpu
 
 If you have a problematic data file that won't upload somewhere, you may be able to run it through combine-kits.py, listing only that file as input. A new file will be written that might upload OK.
 
-## Technial discussion about sniff-ancestry
+## Technical discussion about sniff-ancestry
 
 At present, the company does not provide any way to directly download match lists. So one needs to get creative. If the match list is displayed in a web page, it's possible to pull out the information.
 
