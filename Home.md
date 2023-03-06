@@ -2,6 +2,15 @@
 
 It's a place for feedback, discussion, collaboration, ideas, suggestions, etc.
 
+## Keywords
+
+matchlist DNA AncestryDNA spreadsheet chromosome download python script genetic genealogy utility csv FamilyFinder 23andMe MyHeritage ancestry  gephi graph network tree gedmatch autosomal matching html web programming
+
+## Spring 2023
+
+This site is still relevant, and I use the tools daily.
+For AncestryDNA match downloads to a spreadsheet, new matches can be captured by listing newest ones first, then using the sniff-ancestry program with the matches that show up at the top of the list.
+
 ## Winter 2022
 
 Some methods of graphing clusters of matches, e.g. from Ancestry, involve putting names manually into spreadsheets. Using the name of the person seems to be problematic because names are not unique identifiers. I also have this problem with Family Finder matches, because even though I can download the match list as a .csv file, there is no unique identifier available. If two people match someone named John Doe, there is no way to tell if it's the same person. I've run across many instances of duplicate names. With a large database of people and the possibility that users will use initials or aliases instead of an actual name, the problem gets worse. sniff-ancestry.py overcomes this issue because it also saves a unique identifier in the spreadsheet.
