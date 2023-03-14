@@ -72,6 +72,38 @@ The script also requires python3. Some installations of python may still be pyth
 python3 and you can import bs4 with the lxml parser, the script should run for you. Everything else in the script is pretty standard.
 If anything is missing at runtime, just run `pip install <missing thing>` to get it.
 
+## Using queries in ff-matchgraph
+
+ff-matchgraph builds a sqlite database from the input files (match lists). Then it's possible to run various SQL queries. For example,
+if the match lists represent a set of probably-related people, show the match names of all of the people who match more than one person
+and one of those is the person whose ID is 59 in the people table:
+
+<pre>
+sqlite> select p.name,sum(e.cm),count(e.cm)
+   from edges e
+   inner join people p on p.rowid=e.target
+   where e.source in
+       (select rowid from people where kit in ('12476','143377','152715','155105','214101','249948','25289','301228'))
+   and p.rowid in
+       (select target from edges where source=59)
+   group by e.target having count(e.cm) > 1 and sum(e.cm) < 500
+   order by 2
+   limit 10;
++-----------------------------+-----------+-------------+
+|            name             | sum(e.cm) | count(e.cm) |
++-----------------------------+-----------+-------------+
+| Carol Wolfe                 | 19.01     | 2           |
+| C S                         | 20.8      | 2           |
+| M K                         | 21.38     | 2           |
+| Mr. Steve Ransom Payne      | 22.47     | 2           |
+| THOMAS BEAVER               | 23.11     | 2           |
+| Mrs. Margaret Jane Annis    | 23.13     | 2           |
+| Regina May Max Endis        | 23.28     | 2           |
+| Harley Wilson               | 23.67     | 2           |
+| James Smith                 | 23.93     | 2           |
+| Jerry P Williams            | 23.94     | 2           |
++-----------------------------+-----------+-------------+
+</pre>
 
 ## More to come
 
