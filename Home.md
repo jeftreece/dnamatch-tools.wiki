@@ -21,27 +21,6 @@ sniff-ancestry.py: a few minor issues have been fixed, and there is some validat
 
 sniff-ff.py: I have this script for pulling matches out of Family Finder match lists, into a format that's more directly usable by gephi et al. However, I'm not pushing out this version yet because there's a difficult issue with duplicate names. There can be multiple instances of people with the same name in the match lists.
 
-## Winter 2021
-
-A tool for getting match lists into a spreadsheet, sniff-ancestry.py, is new. A companion, merge-csv.py, is helpful in putting multiple match list spreadsheets into one merged list.
-
-Also opened up the discussion forum as a place to ask questions and correspond about experiences.
-
-## Older notes
-
-Gedmatch has imlemented "super kit" for Tier 1 users. In many cases, that may be your best option besides combine-kits.py. You can now upload your separate data files to gedmatch without using combine-kits.py, combine them into a "super kit" on the Gedmatch site, and then mark all of the individual kits as "research" so they don't show up in public searches.
-
-combine-kits user stories are still valid, however. You may wish to have access to the combined kit for other reasons, or you may want to see the raw data resulting from combining kits. There have also been many reports of "incompatible" data files that won't upload to gedmatch. These "incompatible" data files may be fixed by running combine-kits.py on the single data file that's failing. The output is likely to be "clean" and upload OK to gedmatch.
-
-I've used my own data files (myself and two parents at three testing companies) to produce a combined and extended kit for myself, which I uploaded to gedmatch. The resulting kit had far greater coverage and eliminated almost all
-of the matches that previously had poor overlap. I will fix defects and accept contributions to this project. Feel free to edit this wiki.
-
-In one case I'm looking into, a split segment with a matching person became one segment, and an additional segment emerged. Results from my own trials have been very good.
-
-Not much testing has been done with phasing. I am corresponding with Dr. Tim Janzen about how to best test and utilize the phased results.
-
-I don't know of defects, but as this project is in very early stages, you may expect some issues when running it. All feedback is welcome.
-
 ## Technical discussion about merging DNA raw data
 
 The input file is a simple .csv. Most of the testing companies use a similar format. This means the programs here will likely support your data file "out of the box" and if not, it may be a few simple changes to get it to work.
@@ -104,6 +83,28 @@ sqlite> select p.name,sum(e.cm),count(e.cm)
 | Jerry P Williams            | 23.94     | 2           |
 +-----------------------------+-----------+-------------+
 </pre>
+
+## Older notes
+
+Gedmatch has imlemented "super kit" for Tier 1 users. In many cases, that may be your best option besides combine-kits.py. You can now upload your separate data files to gedmatch without using combine-kits.py, combine them into a "super kit" on the Gedmatch site, and then mark all of the individual kits as "research" so they don't show up in public searches.
+
+combine-kits user stories are still valid, however. You may wish to have access to the combined kit for other reasons, or you may want to see the raw data resulting from combining kits. There have also been many reports of "incompatible" data files that won't upload to gedmatch. These "incompatible" data files may be fixed by running combine-kits.py on the single data file that's failing. The output is likely to be "clean" and upload OK to gedmatch.
+
+I've used my own data files (myself and two parents at three testing companies) to produce a combined and extended kit for myself, which I uploaded to gedmatch. The resulting kit had far greater coverage and eliminated almost all
+of the matches that previously had poor overlap. I will fix defects and accept contributions to this project. Feel free to edit this wiki.
+
+In one case I'm looking into, a split segment with a matching person became one segment, and an additional segment emerged. Results from my own trials have been very good.
+
+Not much testing has been done with phasing. I am corresponding with Dr. Tim Janzen about how to best test and utilize the phased results.
+
+I don't know of defects, but as this project is in very early stages, you may expect some issues when running it. All feedback is welcome.
+
+## Winter 2021
+
+A tool for getting match lists into a spreadsheet, sniff-ancestry.py, is new. A companion, merge-csv.py, is helpful in putting multiple match list spreadsheets into one merged list.
+
+Also opened up the discussion forum as a place to ask questions and correspond about experiences.
+
 
 ## More to come
 
