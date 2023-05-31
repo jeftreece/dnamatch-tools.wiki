@@ -6,6 +6,15 @@ It's a place for feedback, discussion, collaboration, ideas, suggestions, etc.
 
 matchlist DNA AncestryDNA spreadsheet chromosome download python script genetic genealogy utility csv FamilyFinder 23andMe MyHeritage ancestry  gephi graph network tree gedmatch autosomal matching html web programming
 
+## Summer 2023
+
+Because 23andMe limits the number of matches it shows me, I've been occasionally downloading the match and segment data. This arrives as a .csv file. Then I merged all of the old .csv files into one. I use merge-csv found here to put all of those .csv files together.
+I see a user story here that is not quite handled well by merge-csv.
+If one of my matches updates some information, he/she shows up as a new row of spreadsheet data. In merge-csv, identical rows are de-duplicated. But if a column is different in the refreshed data, the whole row is seen as a different row.
+The user story would be something like "as a tester at <company> I have downloaded various copies of my matches over time, and I want to merge them into one unified list, keeping only the most recent data if any of my matches have updated their basic information in the different revisions of these match lists, so I have the most recent and complete information I can have".
+
+Is there any interest in this user story?
+
 ## Spring 2023
 
 This site is still relevant, and I use the tools daily.
